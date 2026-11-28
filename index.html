@@ -1,11 +1,34 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <meta name="google-site-verification" content="c2tr8iFp-kxgRPqujhlsaFhsfOVHXO-_e7P728Vnv28" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FixFlow Hub | 60 Tech Troubleshooting &amp; Spreadsheet Formula Guides</title>
   <meta name="description" content="Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues with interactive checklists and copyable snippets." />
+  <meta name="google-site-verification" content="c2tr8iFp-kxgRPqujhlsaFhsfOVHXO-_e7P728Vnv28" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://gihanharshanath-ux.github.io/FixFlowHub/" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FixFlow Hub" />
+  <meta property="og:title" content="FixFlow Hub | 60 Tech Troubleshooting &amp; Spreadsheet Formula Guides" />
+  <meta property="og:description" content="Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues with interactive checklists and copyable snippets." />
+  <meta property="og:url" content="https://gihanharshanath-ux.github.io/FixFlowHub/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="FixFlow Hub | 60 Tech Troubleshooting &amp; Spreadsheet Formula Guides" />
+  <meta name="twitter:description" content="Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "FixFlow Hub",
+  "url": "https://gihanharshanath-ux.github.io/FixFlowHub/",
+  "description": "Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues with interactive checklists and copyable snippets."
+}
+  </script>
 
   <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -78,11 +101,11 @@
 
         <!-- Desktop Navigation Links -->
         <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600" aria-label="Primary Navigation">
-          <a href="#/" onclick="jumpCategory('All Guides')" class="hover:text-brand-600 transition-colors">All Guides</a>
+          <a href="#/" class="hover:text-brand-600 transition-colors">All Guides</a>
           <a href="#/" onclick="jumpCategory('Windows & Mac Errors')" class="hover:text-brand-600 transition-colors">Windows &amp; Mac</a>
           <a href="#/" onclick="jumpCategory('Excel & Google Sheets')" class="hover:text-brand-600 transition-colors">Excel &amp; Sheets</a>
           <a href="#/" onclick="jumpCategory('Software & Dev Fixes')" class="hover:text-brand-600 transition-colors">Software &amp; Dev</a>
-          <a href="#/" onclick="jumpQuickReference()" class="hover:text-brand-600 transition-colors">Quick Lookup</a>
+          <a href="#quick-reference" class="hover:text-brand-600 transition-colors">Quick Lookup</a>
         </nav>
 
         <!-- Saved Bookmarks Button -->
@@ -105,8 +128,9 @@
   </header>
 
   <!-- ==================== ADSENSE TOP AD SLOT ==================== -->
+  <!-- Clearly labeled and spaced away from interactive controls -->
   <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 mt-6 mb-4">
-    <div id="topAdSlot" class="bg-slate-100 border border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center min-h-[104px]">
+    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center min-h-[104px]">
       <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1.5">Advertisement</span>
       <div class="w-full max-w-[728px] min-h-[72px] bg-white rounded-xl border border-slate-200 flex items-center justify-center px-4 py-2 text-slate-400 text-xs sm:text-sm">
         <span>Google AdSense Responsive Leaderboard Slot (728×90 / 320×100)</span>
@@ -121,7 +145,7 @@
 
   <!-- ==================== ADSENSE FOOTER AD SLOT ==================== -->
   <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 my-8">
-    <div id="footerAdSlot" class="bg-slate-100 border border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center min-h-[104px]">
+    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center min-h-[104px]">
       <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1.5">Advertisement</span>
       <div class="w-full max-w-[970px] min-h-[72px] bg-white rounded-xl border border-slate-200 flex items-center justify-center px-4 py-2 text-slate-400 text-xs sm:text-sm">
         <span>Google AdSense Multiplex / Footer Banner Slot</span>
@@ -149,7 +173,7 @@
             <li><a href="#/" onclick="jumpCategory('Windows & Mac Errors')" class="hover:text-white transition-colors">Windows &amp; Mac Errors (20)</a></li>
             <li><a href="#/" onclick="jumpCategory('Excel & Google Sheets')" class="hover:text-white transition-colors">Excel &amp; Google Sheets (20)</a></li>
             <li><a href="#/" onclick="jumpCategory('Software & Dev Fixes')" class="hover:text-white transition-colors">Software &amp; Dev Fixes (20)</a></li>
-            <li><a href="#/" onclick="jumpQuickReference()" class="hover:text-white transition-colors">Error &amp; Formula Lookup</a></li>
+            <li><a href="#quick-reference" class="hover:text-white transition-colors">Error &amp; Formula Lookup</a></li>
           </ul>
         </div>
 
@@ -203,57 +227,15 @@
 
   <!-- ==================== APPLICATION DATA & ROUTER ==================== -->
   <script>
-    // ==================== SITE CONFIGURATION (UPDATE BEFORE GO-LIVE) ====================
-    const SITE_CONFIG = {
-      supportEmail: "support@fixflowhub.example",
-      adsEmail: "ads@fixflowhub.example",
-      adsenseEnabled: false,
-      adsensePublisherId: "ca-pub-0000000000000000",
-      adsenseTopSlotId: "",
-      adsenseFooterSlotId: ""
-    };
+    // Set copyright year safely
+    document.getElementById('copyrightYear').textContent = String(new Date().getFullYear());
 
-    document.getElementById("copyrightYear").textContent = String(new Date().getFullYear());
-
-    function initAdSenseSlots() {
-      if (!SITE_CONFIG.adsenseEnabled || !SITE_CONFIG.adsenseTopSlotId || !SITE_CONFIG.adsenseFooterSlotId) {
-        return;
-      }
-      const script = document.createElement("script");
-      script.async = true;
-      script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(SITE_CONFIG.adsensePublisherId)}`;
-      script.crossOrigin = "anonymous";
-      document.head.appendChild(script);
-
-      const topEl = document.getElementById("topAdSlot");
-      if (topEl) {
-        topEl.innerHTML = `
-          <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1.5">Advertisement</span>
-          <ins class="adsbygoogle block w-full" style="display:block" data-ad-client="${escapeHtml(SITE_CONFIG.adsensePublisherId)}" data-ad-slot="${escapeHtml(SITE_CONFIG.adsenseTopSlotId)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
-        `;
-      }
-
-      const footerEl = document.getElementById("footerAdSlot");
-      if (footerEl) {
-        footerEl.innerHTML = `
-          <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1.5">Advertisement</span>
-          <ins class="adsbygoogle block w-full" style="display:block" data-ad-client="${escapeHtml(SITE_CONFIG.adsensePublisherId)}" data-ad-slot="${escapeHtml(SITE_CONFIG.adsenseFooterSlotId)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
-        `;
-      }
-
-      try {
-        (window.adsbygoogle = window.adsbygoogle || []).push({});
-        (window.adsbygoogle = window.adsbygoogle || []).push({});
-      } catch (e) {
-        // Ignore ad push errors during local testing
-      }
-    }
-
+    // Helper to convert title + id into URL-safe slug
     function makeSlug(id, title) {
       const base = title
         .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-+|-+$/g, "");
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
       return `${id}-${base}`;
     }
 
@@ -430,7 +412,7 @@
           "Press Ctrl + Shift + Esc to open Task Manager and sort by CPU, Memory, and Disk to spot the exact offending process.",
           "Disable unnecessary startup apps under the Startup apps tab and set heavy background tasks to Manual where appropriate.",
           "Scan system files with SFC and DISM to repair corrupted OS binaries causing background loops.",
-          "Check drive health and ensure Windows is installed on an SSD rather than an aging mechanical HDD."
+          "Check drive health and ensure Windows is installed on an SSD rather than a aging mechanical HDD."
         ],
         checklist: [
           "Identified top CPU/Disk consumer in Task Manager",
@@ -2197,16 +2179,7 @@
         showToast("Saved to your guides list!");
       }
       saveBookmarks();
-
-      const hash = window.location.hash || "#/";
-      if (hash.startsWith("#/guides/")) {
-        const guideMatch = hash.match(/^#\/guides\/([^/?#]+)/);
-        if (guideMatch && guideMatch[1]) {
-          renderGuideDetailView(decodeURIComponent(guideMatch[1]));
-          return;
-        }
-      }
-      refreshResultsOnly();
+      renderRoute();
     }
 
     function updateHeaderSavedBadge() {
@@ -2319,7 +2292,7 @@
       return "bg-amber-50 text-amber-800 border-amber-200";
     }
 
-    // ==================== FILTERING & PARTIAL RESULT REFRESH ====================
+    // ==================== FILTERING ====================
     function getFilteredGuides() {
       const q = state.search.trim().toLowerCase();
       return RAW_GUIDES.filter(g => {
@@ -2340,7 +2313,19 @@
       });
     }
 
-    function buildFilterControlsHtml() {
+    // ==================== HOME VIEW RENDERER ====================
+    function renderHomeView() {
+      document.title = "FixFlow Hub | 60 Tech Troubleshooting & Spreadsheet Formula Guides";
+      const app = document.getElementById("appContainer");
+      const filtered = getFilteredGuides();
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / state.perPage));
+      if (state.page > totalPages) state.page = totalPages;
+
+      const startIdx = state.showAll ? 0 : (state.page - 1) * state.perPage;
+      const endIdx = state.showAll ? total : Math.min(startIdx + state.perPage, total);
+      const visibleGuides = filtered.slice(startIdx, endIdx);
+
       const categoryPillsHtml = CATEGORIES.map(cat => {
         const count = cat === "All Guides"
           ? RAW_GUIDES.length
@@ -2369,67 +2354,6 @@
       const difficultyOptionsHtml = DIFFICULTIES.map(d =>
         `<option value="${escapeHtml(d)}" ${state.difficulty === d ? "selected" : ""}>${escapeHtml(d)}</option>`
       ).join("");
-
-      return `
-        <div class="flex flex-wrap items-center gap-2">
-          ${categoryPillsHtml}
-        </div>
-
-        <div class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div class="flex flex-wrap items-center gap-2.5">
-            <label class="sr-only" for="platformSelect">Platform</label>
-            <select
-              id="platformSelect"
-              onchange="setPlatformFilter(this.value)"
-              class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-600"
-            >
-              ${platformOptionsHtml}
-            </select>
-
-            <label class="sr-only" for="difficultySelect">Difficulty</label>
-            <select
-              id="difficultySelect"
-              onchange="setDifficultyFilter(this.value)"
-              class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-600"
-            >
-              ${difficultyOptionsHtml}
-            </select>
-
-            <button
-              type="button"
-              onclick="toggleSavedFilter()"
-              class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-colors ${
-                state.savedOnly
-                  ? "bg-amber-50 border-amber-400 text-amber-900"
-                  : "bg-white border-slate-300 text-slate-700 hover:bg-slate-50"
-              }"
-            >
-              Saved Only (${bookmarkedIds.length})
-            </button>
-
-            <button
-              type="button"
-              onclick="resetAllFilters()"
-              class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
-            >
-              Reset
-            </button>
-          </div>
-
-          <div id="resultCountLabel" class="text-xs sm:text-sm font-semibold text-slate-600"></div>
-        </div>
-      `;
-    }
-
-    function buildResultsSectionHtml() {
-      const filtered = getFilteredGuides();
-      const total = filtered.length;
-      const totalPages = Math.max(1, Math.ceil(total / state.perPage));
-      if (state.page > totalPages) state.page = totalPages;
-
-      const startIdx = state.showAll ? 0 : (state.page - 1) * state.perPage;
-      const endIdx = state.showAll ? total : Math.min(startIdx + state.perPage, total);
-      const visibleGuides = filtered.slice(startIdx, endIdx);
 
       const cardsHtml = visibleGuides.map(g => {
         const saved = isBookmarked(g.id);
@@ -2463,7 +2387,7 @@
               </div>
 
               <h2 class="text-lg font-bold text-slate-900 leading-snug mb-2">
-                <a href="#/guides/${escapeHtml(g.slug)}" class="hover:text-brand-600 transition-colors">
+                <a href="guides/${escapeHtml(g.slug)}.html" class="hover:text-brand-600 transition-colors">
                   <span class="text-xs font-mono text-slate-400 mr-1.5">#${g.id}</span>${escapeHtml(g.title)}
                 </a>
               </h2>
@@ -2480,7 +2404,7 @@
                 <span>${escapeHtml(g.timeToFix)}</span>
               </div>
               <a
-                href="#/guides/${escapeHtml(g.slug)}"
+                href="guides/${escapeHtml(g.slug)}.html"
                 class="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition-colors shadow-sm"
               >
                 <span>Open Guide</span>
@@ -2540,97 +2464,12 @@
         `;
       }
 
-      const countText = total === 0
-        ? "Showing 0 guides"
-        : state.showAll
-          ? `Showing all ${total} guide${total === 1 ? "" : "s"}`
-          : `Showing ${startIdx + 1}–${endIdx} of ${total} guide${total === 1 ? "" : "s"}`;
-
-      return {
-        countText,
-        html: `
-          ${total === 0 ? `
-            <div class="bg-white rounded-3xl border border-slate-200 p-12 text-center mb-10">
-              <h2 class="text-lg font-bold text-slate-900 mb-2">No matching guides found</h2>
-              <p class="text-sm text-slate-500 max-w-md mx-auto mb-5">
-                Try another search keyword or reset your category, platform, or difficulty filters.
-              </p>
-              <button
-                type="button"
-                onclick="resetAllFilters()"
-                class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition-colors"
-              >
-                Reset All Filters
-              </button>
-            </div>
-          ` : `
-            <section aria-label="Troubleshooting Guides" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-              ${cardsHtml}
-            </section>
-          `}
-
-          ${total > 0 ? `
-            <div class="bg-white rounded-2xl border border-slate-200 p-4 mb-12 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <div class="flex items-center gap-3 text-xs sm:text-sm text-slate-600">
-                <span class="font-semibold text-slate-800">
-                  ${state.showAll ? "All Guides View" : `Page ${state.page} of ${totalPages}`}
-                </span>
-                <span>•</span>
-                <button
-                  type="button"
-                  onclick="toggleShowAllMode()"
-                  class="text-brand-600 hover:text-brand-700 font-semibold underline underline-offset-2"
-                >
-                  ${state.showAll ? "Paginate (12 per page)" : "Show All Guides"}
-                </button>
-              </div>
-              ${paginationButtonsHtml}
-            </div>
-          ` : ""}
-        `
-      };
-    }
-
-    function updateClearSearchButton() {
-      const container = document.getElementById("clearSearchContainer");
-      if (!container) return;
-      container.innerHTML = state.search
-        ? `<button
-            type="button"
-            onclick="clearSearchInput()"
-            class="px-2.5 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-semibold"
-          >
-            Clear
-          </button>`
-        : "";
-    }
-
-    function refreshResultsOnly() {
-      const filterSection = document.getElementById("filterSection");
-      const resultsContainer = document.getElementById("resultsContainer");
-      if (!filterSection || !resultsContainer) {
-        renderHomeView();
-        return;
-      }
-      filterSection.innerHTML = buildFilterControlsHtml();
-      const { countText, html } = buildResultsSectionHtml();
-      const countEl = document.getElementById("resultCountLabel");
-      if (countEl) countEl.textContent = countText;
-      resultsContainer.innerHTML = html;
-      updateClearSearchButton();
-    }
-
-    // ==================== HOME VIEW RENDERER ====================
-    function renderHomeView() {
-      document.title = "FixFlow Hub | 60 Tech Troubleshooting & Spreadsheet Formula Guides";
-      const app = document.getElementById("appContainer");
-
       const quickTableRows = RAW_GUIDES.map(g => `
         <tr class="hover:bg-slate-50 transition-colors">
           <td class="px-4 py-3 text-xs font-mono text-slate-500 whitespace-nowrap">#${g.id}</td>
           <td class="px-4 py-3 text-xs font-semibold text-slate-700 whitespace-nowrap">${escapeHtml(g.platform)}</td>
           <td class="px-4 py-3 text-sm font-semibold text-slate-900">
-            <a href="#/guides/${escapeHtml(g.slug)}" class="hover:text-brand-600 underline-offset-2 hover:underline">${escapeHtml(g.title)}</a>
+            <a href="guides/${escapeHtml(g.slug)}.html" class="hover:text-brand-600 underline-offset-2 hover:underline">${escapeHtml(g.title)}</a>
           </td>
           <td class="px-4 py-3 text-xs text-slate-600 hidden sm:table-cell">${escapeHtml(g.category)}</td>
           <td class="px-4 py-3 text-xs font-semibold text-slate-600 whitespace-nowrap">${escapeHtml(g.difficulty)}</td>
@@ -2653,7 +2492,7 @@
                 Search 20 Windows &amp; macOS error fixes, 20 Excel &amp; Google Sheets formula guides, and 20 software &amp; developer troubleshooting walkthroughs.
               </p>
 
-              <!-- Search Input (Preserves focus while typing) -->
+              <!-- Search Input -->
               <div class="relative max-w-2xl mx-auto">
                 <svg class="w-5 h-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -2666,7 +2505,15 @@
                   placeholder="Search error codes, formulas, or tools (e.g., 0x80070005, XLOOKUP, QUERY, Docker, CORS)..."
                   class="w-full pl-12 pr-20 py-3.5 rounded-2xl border border-slate-300 bg-slate-50 focus:bg-white text-slate-900 placeholder-slate-400 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent transition-all"
                 />
-                <div id="clearSearchContainer" class="absolute right-3 top-1/2 -translate-y-1/2"></div>
+                ${state.search ? `
+                  <button
+                    type="button"
+                    onclick="clearSearchInput()"
+                    class="absolute right-3 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-semibold"
+                  >
+                    Clear
+                  </button>
+                ` : ""}
               </div>
 
               <!-- Quick Search Chips -->
@@ -2686,12 +2533,102 @@
           </section>
 
           <!-- Category Pills & Secondary Filters -->
-          <section id="filterSection" aria-label="Filters" class="mb-6 space-y-4">
-            ${buildFilterControlsHtml()}
+          <section aria-label="Filters" class="mb-6 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              ${categoryPillsHtml}
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <label class="sr-only" for="platformSelect">Platform</label>
+                <select
+                  id="platformSelect"
+                  onchange="setPlatformFilter(this.value)"
+                  class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-600"
+                >
+                  ${platformOptionsHtml}
+                </select>
+
+                <label class="sr-only" for="difficultySelect">Difficulty</label>
+                <select
+                  id="difficultySelect"
+                  onchange="setDifficultyFilter(this.value)"
+                  class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-600"
+                >
+                  ${difficultyOptionsHtml}
+                </select>
+
+                <button
+                  type="button"
+                  onclick="toggleSavedFilter()"
+                  class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-colors ${
+                    state.savedOnly
+                      ? "bg-amber-50 border-amber-400 text-amber-900"
+                      : "bg-white border-slate-300 text-slate-700 hover:bg-slate-50"
+                  }"
+                >
+                  Saved Only (${bookmarkedIds.length})
+                </button>
+
+                <button
+                  type="button"
+                  onclick="resetAllFilters()"
+                  class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+                >
+                  Reset
+                </button>
+              </div>
+
+              <div class="text-xs sm:text-sm font-semibold text-slate-600">
+                ${total === 0
+                  ? "Showing 0 guides"
+                  : state.showAll
+                    ? `Showing all ${total} guide${total === 1 ? "" : "s"}`
+                    : `Showing ${startIdx + 1}–${endIdx} of ${total} guide${total === 1 ? "" : "s"}`}
+              </div>
+            </div>
           </section>
 
-          <!-- Dynamic Cards & Pagination -->
-          <div id="resultsContainer"></div>
+          <!-- Guides Grid or Empty State -->
+          ${total === 0 ? `
+            <div class="bg-white rounded-3xl border border-slate-200 p-12 text-center mb-10">
+              <h2 class="text-lg font-bold text-slate-900 mb-2">No matching guides found</h2>
+              <p class="text-sm text-slate-500 max-w-md mx-auto mb-5">
+                Try another search keyword or reset your category, platform, or difficulty filters.
+              </p>
+              <button
+                type="button"
+                onclick="resetAllFilters()"
+                class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition-colors"
+              >
+                Reset All Filters
+              </button>
+            </div>
+          ` : `
+            <section aria-label="Troubleshooting Guides" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+              ${cardsHtml}
+            </section>
+          `}
+
+          <!-- Pagination & Show All Toggle -->
+          ${total > 0 ? `
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 mb-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex items-center gap-3 text-xs sm:text-sm text-slate-600">
+                <span class="font-semibold text-slate-800">
+                  ${state.showAll ? "All Guides View" : `Page ${state.page} of ${totalPages}`}
+                </span>
+                <span>•</span>
+                <button
+                  type="button"
+                  onclick="toggleShowAllMode()"
+                  class="text-brand-600 hover:text-brand-700 font-semibold underline underline-offset-2"
+                >
+                  ${state.showAll ? "Paginate (12 per page)" : "Show All Guides"}
+                </button>
+              </div>
+              ${paginationButtonsHtml}
+            </div>
+          ` : ""}
 
           <!-- Quick Reference Lookup Table -->
           <section id="quick-reference" class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
@@ -2722,7 +2659,12 @@
         </main>
       `;
 
-      refreshResultsOnly();
+      // Restore cursor focus cleanly if typing in search box
+      const searchEl = document.getElementById("searchInput");
+      if (searchEl && document.activeElement === searchEl) {
+        const len = searchEl.value.length;
+        searchEl.setSelectionRange(len, len);
+      }
     }
 
     // ==================== GUIDE DETAIL VIEW RENDERER ====================
@@ -2799,7 +2741,7 @@
 
       const relatedHtml = relatedGuides.map(rel => `
         <a
-          href="#/guides/${escapeHtml(rel.slug)}"
+          href="guides/${escapeHtml(rel.slug)}.html"
           class="block bg-white rounded-2xl border border-slate-200 hover:border-brand-300 p-4 transition-all shadow-sm hover:shadow"
         >
           <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600">#${rel.id} • ${escapeHtml(rel.platform)}</span>
@@ -2976,72 +2918,54 @@
       if (!window.location.hash || window.location.hash.startsWith("#/guides/")) {
         window.location.hash = "#/";
       } else {
-        refreshResultsOnly();
+        renderHomeView();
       }
     }
 
     function jumpCategory(category) {
       state.category = category;
-      state.savedOnly = false;
       state.page = 1;
       if (window.location.hash === "#/" || window.location.hash === "") {
-        refreshResultsOnly();
+        renderHomeView();
       } else {
         window.location.hash = "#/";
-      }
-    }
-
-    function jumpQuickReference() {
-      const scrollToTable = () => {
-        const el = document.getElementById("quick-reference");
-        if (el) el.scrollIntoView({ behavior: "smooth" });
-      };
-      if (window.location.hash === "#/" || window.location.hash === "") {
-        scrollToTable();
-      } else {
-        window.location.hash = "#/";
-        setTimeout(scrollToTable, 60);
       }
     }
 
     function setPlatformFilter(platform) {
       state.platform = platform;
       state.page = 1;
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     function setDifficultyFilter(difficulty) {
       state.difficulty = difficulty;
       state.page = 1;
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     function handleSearchInput(val) {
       state.search = val;
       state.page = 1;
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     function clearSearchInput() {
       state.search = "";
       state.page = 1;
-      const searchEl = document.getElementById("searchInput");
-      if (searchEl) searchEl.value = "";
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     function applyQuickSearch(term) {
       state.search = term;
       state.page = 1;
-      const searchEl = document.getElementById("searchInput");
-      if (searchEl) searchEl.value = term;
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     function toggleSavedFilter() {
       state.savedOnly = !state.savedOnly;
       state.page = 1;
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     function toggleSavedFromHeader() {
@@ -3050,7 +2974,7 @@
       if (window.location.hash !== "#/" && window.location.hash !== "") {
         window.location.hash = "#/";
       } else {
-        refreshResultsOnly();
+        renderHomeView();
       }
     }
 
@@ -3061,23 +2985,21 @@
       state.search = "";
       state.savedOnly = false;
       state.page = 1;
-      const searchEl = document.getElementById("searchInput");
-      if (searchEl) searchEl.value = "";
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     function goToPage(pageNum) {
       const total = getFilteredGuides().length;
       const maxPage = Math.max(1, Math.ceil(total / state.perPage));
       state.page = Math.min(Math.max(1, pageNum), maxPage);
-      refreshResultsOnly();
+      renderHomeView();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function toggleShowAllMode() {
       state.showAll = !state.showAll;
       state.page = 1;
-      refreshResultsOnly();
+      renderHomeView();
     }
 
     // ==================== HASH ROUTER ====================
@@ -3093,56 +3015,64 @@
       }
     }
 
+    
+    // Apply URL query parameters if arriving from a static guide page (?category=... or ?saved=1)
+    (function applyInitialQueryParams() {
+      const params = new URLSearchParams(window.location.search);
+      const cat = params.get("category");
+      if (cat && CATEGORIES.includes(cat)) {
+        state.category = cat;
+      }
+      if (params.get("saved") === "1") {
+        state.savedOnly = true;
+      }
+    })();
+
     window.addEventListener("hashchange", renderRoute);
-    window.addEventListener("DOMContentLoaded", () => {
-      initAdSenseSlots();
-      renderRoute();
-    });
+    window.addEventListener("DOMContentLoaded", renderRoute);
 
     // ==================== LEGAL MODAL ====================
-    function getLegalPages() {
-      return {
-        about: {
-          title: "About FixFlow Hub",
-          body: `
-            <p><strong>FixFlow Hub</strong> provides clear, practical step-by-step troubleshooting guides, spreadsheet formulas, and software/developer fixes designed to help users resolve everyday technical problems quickly.</p>
-            <p>Each guide includes actionable steps, copyable commands or formulas, interactive verification checklists, and answers to common questions.</p>
-          `
-        },
-        contact: {
-          title: "Contact Us",
-          body: `
-            <p>Have feedback on a troubleshooting guide, spotted an error code nuance, or want to reach out regarding partnerships or advertising?</p>
-            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
-              <p><strong>Support &amp; Editorial:</strong> ${escapeHtml(SITE_CONFIG.supportEmail)}</p>
-              <p><strong>Advertising &amp; Inquiries:</strong> ${escapeHtml(SITE_CONFIG.adsEmail)}</p>
-            </div>
-          `
-        },
-        privacy: {
-          title: "Privacy Policy",
-          body: `
-            <p><strong>Effective Date:</strong> January 1, 2026</p>
-            <p>FixFlow Hub respects your privacy. Saved bookmarks and checklist progress are stored locally in your browser using <code>localStorage</code> and are not transmitted to a backend server by this application.</p>
-            <h3 class="font-bold text-slate-900">Google AdSense &amp; Cookies (Including DART)</h3>
-            <p>Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies (such as the DoubleClick DART cookie) enables it and its partners to serve ads to visitors based on their visit to this site and/or other sites on the Internet.</p>
-            <p>Users may opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-brand-600 underline">Google Ads Settings</a>.</p>
-            <h3 class="font-bold text-slate-900">GDPR &amp; CCPA Notice</h3>
-            <p>If you are located in the European Economic Area (EEA), the UK, or California (under CCPA/CPRA), you may have rights regarding data access, deletion, or ad personalization preferences. Because this site operates client-side without account registration or server-side personal profile storage, local browser storage can be cleared at any time in your browser settings.</p>
-          `
-        },
-        terms: {
-          title: "Terms & Conditions",
-          body: `
-            <p>By using FixFlow Hub, you agree to use all troubleshooting steps, commands, and formulas at your own discretion.</p>
-            <p>Always back up important files, documents, and databases before modifying system settings, registries, disk partitions, or production environments. Content is provided "as is" for informational purposes without warranty.</p>
-          `
-        }
-      };
-    }
+    const LEGAL_PAGES = {
+      about: {
+        title: "About FixFlow Hub",
+        body: `
+          <p><strong>FixFlow Hub</strong> provides clear, practical step-by-step troubleshooting guides, spreadsheet formulas, and software/developer fixes designed to help users resolve everyday technical problems quickly.</p>
+          <p>Each guide includes actionable steps, copyable commands or formulas, interactive verification checklists, and answers to common questions.</p>
+        `
+      },
+      contact: {
+        title: "Contact Us",
+        body: `
+          <p>Have feedback on a troubleshooting guide, spotted an error code nuance, or want to reach out regarding partnerships or advertising?</p>
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+            <p><strong>Support &amp; Editorial:</strong> support@fixflowhub.example</p>
+            <p><strong>Advertising &amp; Inquiries:</strong> ads@fixflowhub.example</p>
+          </div>
+        `
+      },
+      privacy: {
+        title: "Privacy Policy",
+        body: `
+          <p><strong>Effective Date:</strong> January 1, 2026</p>
+          <p>FixFlow Hub respects your privacy. Saved bookmarks and checklist progress are stored locally in your browser using <code>localStorage</code> and are not transmitted to a backend server by this application.</p>
+          <h3 class="font-bold text-slate-900">Google AdSense &amp; Cookies (Including DART)</h3>
+          <p>Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies (such as the DoubleClick DART cookie) enables it and its partners to serve ads to visitors based on their visit to this site and/or other sites on the Internet.</p>
+          <p>Users may opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-brand-600 underline">Google Ads Settings</a>.</p>
+          <h3 class="font-bold text-slate-900">GDPR &amp; CCPA Notice</h3>
+          <p>If you are located in the European Economic Area (EEA), the UK, or California (under CCPA/CPRA), you may have rights regarding data access, deletion, or ad personalization preferences. Because this site operates client-side without account registration or server-side personal profile storage, local browser storage can be cleared at any time in your browser settings.</p>
+        `
+      },
+      terms: {
+        title: "Terms & Conditions",
+        body: `
+          <p>By using FixFlow Hub, you agree to use all troubleshooting steps, commands, and formulas at your own discretion.</p>
+          <p>Always back up important files, documents, and databases before modifying system settings, registries, disk partitions, or production environments. Content is provided "as is" for informational purposes without warranty.</p>
+        `
+      }
+    };
 
     function openLegalModal(key) {
-      const page = getLegalPages()[key];
+      const page = LEGAL_PAGES[key];
       if (!page) return;
       document.getElementById("legalModalTitle").textContent = page.title;
       document.getElementById("legalModalBody").innerHTML = page.body;
